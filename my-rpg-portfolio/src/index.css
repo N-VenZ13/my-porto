@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* TAMBAHAN PENTING: Lock Viewport */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Mencegah scrollbar muncul */
+}
+
+:root {
+  image-rendering: pixelated; /* PENTING: Agar game tidak blur */
+}
+
+
+
+/* Custom Scrollbar untuk Modal */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #102210;
+}
+::-webkit-scrollbar-thumb {
+  background: #234823;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #13ec13;
+}
